@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muhammad Farhat Haqi - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Background Animasi -->
+    <div class="background-animation">
+        <div class="circle circle-1"></div>
+        <div class="circle circle-2"></div>
+        <div class="circle circle-3"></div>
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-code"></i>
+                <span>FH</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">Tentang</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Proyek</a></li>
+                <li><a href="#contact" class="nav-link">Kontak</a></li>
+            </ul>
+            <div class="nav-extras">
+                <button class="theme-toggle" id="themeToggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="stars"></div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span class="highlight">Muhammad Farhat Haqi</span>
+                </h1>
+                <p class="hero-subtitle">Computer System Engineer & IoT Enthusiast</p>
+                <p class="hero-description">
+                    Mahasiswa Sistem Komputer dengan passion di bidang Arduino, Embedded Systems, dan Web Development
+                </p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">
+                        <span>Hubungi Saya</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#projects" class="btn btn-secondary">
+                        <i class="fas fa-folder"></i>
+                        <span>Lihat Proyek</span>
+                    </a>
+                </div>
+                <div class="social-links">
+                    <a href="https://wa.me/6289993246" class="social-icon" title="WhatsApp">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                    <a href="mailto:haqiifarhat@gmail.com" class="social-icon" title="Email">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                    <a href="#" class="social-icon" title="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="avatar-wrapper">
+                    <div class="avatar">
+                        <img src="profile.jpeg" alt="Muhammad Farhat Haqi" class="profile-img">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll to explore</span>
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-text">Tentang Saya</span>
+                <span class="title-line"></span>
+            </h2>
+            
+            <div class="about-grid">
+                <div class="about-content">
+                    <h3>Siapa Saya?</h3>
+                    <p>
+                        Saya adalah Muhammad Farhat Haqi, mahasiswa S1 Sistem Komputer di Universitas Pamulang yang bersemangat dalam mengembangkan solusi teknologi inovatif. Dengan latar belakang pendidikan yang kuat di bidang IPS, saya memiliki keseimbangan yang unik antara pemikiran kreatif dan analitis.
+                    </p>
+                    <p>
+                        Saya fokus pada pengembangan sistem embedded dengan Arduino, microcontroller, dan IoT. Selain itu, saya juga tertarik dengan web development modern dan automation.
+                    </p>
+                    <div class="info-boxes">
+                        <div class="info-box">
+                            <h4>📅 Usia</h4>
+                            <p>20 Tahun</p>
+                        </div>
+                        <div class="info-box">
+                            <h4>📍 Lokasi</h4>
+                            <p>Kota Serang, Banten</p>
+                        </div>
+                        <div class="info-box">
+                            <h4>🎓 Kampus</h4>
+                            <p>Universitas Pamulang</p>
+                        </div>
+                        <div class="info-box">
+                            <h4>⚡ Status</h4>
+                            <p>Aktif Belajar</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <div class="stat-number">5+</div>
+                        <div class="stat-label">Proyek Selesai</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">8+</div>
+                        <div class="stat-label">Skills Dikuasai</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">2</div>
+                        <div class="stat-label">Bahasa</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">100%</div>
+                        <div class="stat-label">Dedikasi</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="education">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-text">Pendidikan</span>
+                <span class="title-line"></span>
+            </h2>
+            
+            <div class="timeline">
+                <div class="timeline-item active">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3>S1 Sistem Komputer</h3>
+                        <p class="timeline-subtitle">Universitas Pamulang Serang</p>
+                        <p class="timeline-date">2024 - Sekarang</p>
+                        <p class="timeline-desc">Mempelajari sistem komputer, embedded systems, jaringan komputer, dan programming</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3>SMA Jurusan IPS</h3>
+                        <p class="timeline-subtitle">MA Al-Khairiyah Pipitan</p>
+                        <p class="timeline-date">2021 - 2024</p>
+                        <p class="timeline-desc">Menyelesaikan pendidikan menengah atas dengan fokus pada ilmu pengetahuan sosial</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-text">Keahlian (Skills)</span>
+                <span class="title-line"></span>
+            </h2>
+
+            <div class="skills-grid">
+                <!-- Hard Skills -->
+                <div class="skill-category">
+                    <h3><i class="fas fa-tools"></i> Hard Skills</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span>Arduino</span>
+                                <span class="skill-level">95%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 95%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span>C/C++ Programming</span>
+                                <span class="skill-level">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span>Microsoft Office</span>
+                                <span class="skill-level">90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span>IoT & Embedded Systems</span>
+                                <span class="skill-level">88%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 88%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span>Wokwi Simulation</span>
+                                <span class="skill-level">92%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 92%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span>HTML & CSS</span>
+                                <span class="skill-level">87%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 87%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Soft Skills -->
+                <div class="skill-category">
+                    <h3><i class="fas fa-brain"></i> Soft Skills</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Komunikasi Efektif</span>
+                        <span class="skill-tag">Kerja Sama Tim</span>
+                        <span class="skill-tag">Manajemen Waktu</span>
+                        <span class="skill-tag">Adaptasi Cepat</span>
+                        <span class="skill-tag">Disiplin Tinggi</span>
+                        <span class="skill-tag">Detail Oriented</span>
+                        <span class="skill-tag">Problem Solving</span>
+                        <span class="skill-tag">Kepemimpinan</span>
+                    </div>
+                </div>
+
+                <!-- Languages -->
+                <div class="skill-category">
+                    <h3><i class="fas fa-globe"></i> Bahasa</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span>Bahasa Indonesia</span>
+                                <span class="skill-level">Fluent</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 100%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span>Bahasa Inggris</span>
+                                <span class="skill-level">Good</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 75%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-text">Proyek & Pengalaman</span>
+                <span class="title-line"></span>
+            </h2>
+
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <i class="fas fa-microchip"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>Sistem Kontrol Arduino Pintar</h3>
+                        <p class="project-category">Hardware • Elektronik</p>
+                        <p class="project-description">
+                            Merancang dan membangun sistem kontrol otomatis menggunakan Arduino dengan sensor LDR dan LED. Sistem ini dapat mendeteksi intensitas cahaya dan mengatur pencahayaan secara otomatis.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Arduino Uno</span>
+                            <span class="tech-tag">C++</span>
+                            <span class="tech-tag">IoT</span>
+                        </div>
+                        <div class="project-features">
+                            <li>Sensor LDR untuk deteksi cahaya</li>
+                            <li>Kontrol LED otomatis</li>
+                            <li>Pengujian sistematis</li>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>Simulasi Elektronik Wokwi</h3>
+                        <p class="project-category">Software • Simulation</p>
+                        <p class="project-description">
+                            Membangun simulasi rangkaian elektronik kompleks menggunakan platform Wokwi. Melakukan testing berbagai sensor dan aktuator dengan program C/C++ yang efisien.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Wokwi</span>
+                            <span class="tech-tag">C/C++</span>
+                            <span class="tech-tag">Simulation</span>
+                        </div>
+                        <div class="project-features">
+                            <li>Desain rangkaian digital</li>
+                            <li>Program microcontroller</li>
+                            <li>Testing & debugging</li>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>Sistem Manajemen Stok Toko</h3>
+                        <p class="project-category">Software • Management</p>
+                        <p class="project-description">
+                            Mengembangkan sistem manajemen stok barang untuk toko dengan fitur inventori, laporan penjualan, dan analisis stok real-time menggunakan Excel dan database.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Excel</span>
+                            <span class="tech-tag">Database</span>
+                            <span class="tech-tag">Analysis</span>
+                        </div>
+                        <div class="project-features">
+                            <li>Tracking stok barang</li>
+                            <li>Laporan penjualan</li>
+                            <li>Analisis data real-time</li>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <i class="fas fa-shopping-cart"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>Point of Sale (POS) System</h3>
+                        <p class="project-category">Software • Commerce</p>
+                        <p class="project-description">
+                            Pengalaman operasional sistem POS modern dengan kemampuan mengelola transaksi, inventory, dan customer relationship management yang efisien.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">POS System</span>
+                            <span class="tech-tag">Inventory</span>
+                            <span class="tech-tag">CRM</span>
+                        </div>
+                        <div class="project-features">
+                            <li>Pemrosesan transaksi cepat</li>
+                            <li>Manajemen inventory</li>
+                            <li>Layanan pelanggan prima</li>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>Web Development Projects</h3>
+                        <p class="project-category">Web • Frontend</p>
+                        <p class="project-description">
+                            Mengembangkan website responsif dan interaktif dengan HTML5, CSS3, dan JavaScript. Fokus pada UX/UI yang menarik dan performa optimal.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML5</span>
+                            <span class="tech-tag">CSS3</span>
+                            <span class="tech-tag">JavaScript</span>
+                        </div>
+                        <div class="project-features">
+                            <li>Responsive design</li>
+                            <li>Animasi interaktif</li>
+                            <li>SEO optimized</li>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 6 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>IoT Innovation Lab</h3>
+                        <p class="project-category">Research • Innovation</p>
+                        <p class="project-description">
+                            Eksplorasi teknologi IoT terbaru dengan mengintegrasikan multiple sensors, wireless communication, dan cloud connectivity untuk smart solutions.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">IoT</span>
+                            <span class="tech-tag">Sensors</span>
+                            <span class="tech-tag">Cloud</span>
+                        </div>
+                        <div class="project-features">
+                            <li>Multi-sensor integration</li>
+                            <li>Wireless communication</li>
+                            <li>Data analysis</li>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-text">Hubungi Saya</span>
+                <span class="title-line"></span>
+            </h2>
+
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>Mari Terhubung</h3>
+                    <p>Saya selalu terbuka untuk diskusi tentang teknologi, proyek menarik, atau peluang kolaborasi. Jangan ragu untuk menghubungi saya!</p>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Telepon</h4>
+                            <a href="tel:08999324638">08999324638</a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <a href="mailto:haqiifarhat@gmail.com">haqiifarhat@gmail.com</a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Alamat</h4>
+                            <p>Kota Serang, Banten, Indonesia</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-social">
+                        <a href="https://wa.me/6289993246" class="social-btn" title="WhatsApp">
+                            <i class="fab fa-whatsapp"></i>
+                            <span>WhatsApp</span>
+                        </a>
+                        <a href="mailto:haqiifarhat@gmail.com" class="social-btn" title="Email">
+                            <i class="fas fa-envelope"></i>
+                            <span>Email</span>
+                        </a>
+                        <a href="#" class="social-btn" title="Instagram">
+                            <i class="fab fa-instagram"></i>
+                            <span>Instagram</span>
+                        </a>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" placeholder="Nama Anda" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Email Anda" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" placeholder="Subject">
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Pesan Anda" rows="6" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">
+                        <span>Kirim Pesan</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Muhammad Farhat Haqi. All rights reserved.</p>
+            <p>Designed & Developed with <i class="fas fa-heart"></i> using HTML, CSS & JavaScript</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
